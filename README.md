@@ -17,7 +17,8 @@ I have a habit of writing about different daily stuff, you can find them in this
 Simple Blogging Utility.
 
 ### [FLIPDLE](https://github.com/xemadp/FLIPDLE)
-Play Flipdle [here][https://xemadp.github.io/flipdle/]
+Play Flipdle [here](https://xemadp.github.io/flipdle/)
+
 ### Latex
 You can see some of my Latex Projects ( templates, etc. ) I made for my university on [this page.](https://github.com/KNTU-awesome/latex-templates/)
 
